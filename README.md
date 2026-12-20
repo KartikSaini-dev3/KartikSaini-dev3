@@ -15,6 +15,8 @@ Flutter · Node.js · Supabase · Firebase
 **🛡️ Scam Shield** — detects multi-day video-call scams, alerts family, never reads chats  
 Flutter · Kotlin · Supabase · FCM
 
+## Origin
+🏆 **Won ADHVIT 2026**, a 24-hour hackathon at Poornima University.
 
 ## Tech I use
 Flutter · Dart · Kotlin · Node.js · Express · Next.js · Supabase (Postgres) · Firebase · Python · Railway
