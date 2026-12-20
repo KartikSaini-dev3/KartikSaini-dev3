@@ -20,6 +20,6 @@ Flutter · Kotlin · Supabase · FCM
 Flutter · Dart · Kotlin · Node.js · Express · Next.js · Supabase (Postgres) · Firebase · Python · Railway
 
 ## Find me
-[X](https://x.com/KartikS7689) ·  · kartiksaini1698@gmail.com
+[X](https://x.com/KartikS7689) · kartiksaini1698@gmail.com
 
 💼 Open to SDE / Flutter / Full-stack roles (remote)
